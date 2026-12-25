@@ -1,12 +1,12 @@
 {
-    "version": "0.11.0",
+    "version": "0.12.0",
     "description": "Like netcat, but over your own device mesh: npub-addressed, end-to-end encrypted, no root, no accounts. Membership is a Marmot (MLS) group on Nostr relays; data goes device to device over FIPS.",
     "homepage": "https://github.com/Letdown2491/noscat",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Letdown2491/noscat/releases/download/v0.11.0/noscat-v0.11.0-windows-amd64.zip",
-            "hash": "86bdc4c1c8ffaf1cd41114d81e40fdfa2956b66c8da233f23c5f176cee99ce46"
+            "url": "https://github.com/Letdown2491/noscat/releases/download/v0.12.0/noscat-v0.12.0-windows-amd64.zip",
+            "hash": "b42a51397d763265ff4d8fea16740222d7fb23563484436937fa84e9bf48b161"
         }
     },
     "bin": "noscat.exe",
